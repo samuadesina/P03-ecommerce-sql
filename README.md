@@ -1,40 +1,49 @@
-# P03 ⭐⭐⭐ — Ecommerce SQL
-## The Darko Method 2026 | Student Project
+# Ecommerce SQL  
+## Production-Grade Data Extraction & Modeling
+
+This project demonstrates my ability to work directly with a relational database, write advanced SQL, and design an analytics-ready dataset from normalized source tables.
+
+I didn’t analyze a prebuilt CSV.  
+I built the dataset myself.
 
 ---
 
-## Your Brief
+## 🚀 Project Overview
 
-**Company:** ShopStream Global
-**Your role:** Data Analyst
+**Scenario:**  
+ShopStream Global needed a unified dataset combining orders, customers, products, sellers, and reviews to support:
 
-ShopStream's Chief Data Officer needs a comprehensive raw data extract combining
-orders, customer profiles, product details, seller information, and review scores
-into one flat file for revenue forecasting and customer segmentation.
+- Revenue forecasting  
+- Seller performance analysis  
+- Customer segmentation  
 
-Your job is to connect to the Supabase database, write SQL queries against the
-`ecommerce` schema, and produce `raw-data.csv`.
-
-**Schema:** `ecommerce`
-**Key tables:** `orders`, `customers`, `products`, `sellers`, `reviews`
-
-**Deliverable:** `data/raw-data.csv` — a fully joined five-table extract,
-ready for Module 05 ETL.
+The data lived inside a PostgreSQL database (`ecommerce` schema).  
+My task was to transform five normalized tables into one clean, structured flat file ready for ETL and analytics.
 
 ---
 
-## Success Criteria
+## Data Sources
 
-- [ ] All five tables queried and understood individually
-- [ ] Aggregation queries show: revenue by seller, return rates by product category,
-  average review score per seller
-- [ ] A five-table join produces one row per order with customer, product, seller,
-  and review data
-- [ ] At least two advanced queries: one CTE, one window function ranking customers
-  by total spend
-- [ ] `python run.py` saves `raw-data.csv`
-- [ ] Project pushed to GitHub
+Schema: `ecommerce`
+
+Core tables used:
+- `orders`
+- `customers`
+- `products`
+- `sellers`
+- `reviews`
 
 ---
 
-> Build your project from scratch using the teaching project as your reference.
+## What I Delivered
+
+- Full exploration and validation of all five tables
+- Revenue aggregation by seller
+- Return rates by product category
+- Average review score per seller
+- A five-table join producing **one row per order**
+- A CTE for structured query logic
+- A window function ranking customers by total spend
+- Automated dataset export using Python
+
+Final output:
